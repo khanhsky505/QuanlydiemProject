@@ -1,0 +1,37 @@
+﻿<Window x:Class="QuanlydiemProject.Dashboard"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="Dashboard" Height="450" Width="800">
+    <Grid>
+        <Button Click="user" Content="Manage User" FontSize="20px" HorizontalAlignment="Center" Margin="0,106,0,0" VerticalAlignment="Top" Height="43" Width="248"/>
+        <Button Click="classBTN" Content="Manage Class" FontSize="20px" HorizontalAlignment="Left" Margin="274,296,0,0" VerticalAlignment="Top" Height="43" Width="249"/>
+        <Button Click="SUBJECT" Content="Manage Subject" FontSize="20px" HorizontalAlignment="Left" Margin="274,168,0,0" VerticalAlignment="Top" Height="43" Width="249"/>
+        <Label FontSize="72" Content="Admin" HorizontalContentAlignment="Center" VerticalContentAlignment="Center" HorizontalAlignment="Center" Margin="0,14,0,0" VerticalAlignment="Top" Height="89" Width="292" FontFamily="Cooper Black"/>
+        <Button Click="course" FontSize="20px" Content="Manage Course" HorizontalAlignment="Left" Margin="274,232,0,0" VerticalAlignment="Top" Height="43" Width="249"/>
+        <Button Click="logout"
+        Content="Logout"
+        FontSize="20"
+        FontWeight="SemiBold"
+        Foreground="White"
+        HorizontalAlignment="Center"
+        Margin="0,368,0,0"
+        VerticalAlignment="Top"
+        Height="47"
+        Width="206"
+        Background="#00A651"
+        Padding="5"
+        Cursor="Hand">
+
+            <Button.Effect>
+                <DropShadowEffect ShadowDepth="2"
+                          BlurRadius="6"
+                          Opacity="0.4"/>
+            </Button.Effect>
+
+        </Button>
+    </Grid>
+</Window>

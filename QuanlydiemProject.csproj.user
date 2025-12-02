@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="CreateClass.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Dashboard.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ManageClass.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ManageCourse.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ManageSubject.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ManageUser.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="UpdateClass.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ViewCourse.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ViewDetailCourse.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="ViewMark.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="CreateClass.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Dashboard.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ManageClass.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ManageCourse.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ManageSubject.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ManageUser.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="UpdateClass.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ViewCourse.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ViewDetailCourse.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="ViewMark.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

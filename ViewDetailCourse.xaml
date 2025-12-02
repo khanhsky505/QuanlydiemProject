@@ -1,0 +1,58 @@
+﻿<Window x:Class="QuanlydiemProject.ViewDetailCourse"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="ViewDetailCourse" Height="450" Width="800">
+    <Grid>
+        <ListView PreviewMouseLeftButtonUp="selectStudent" ItemsSource="{Binding users, UpdateSourceTrigger=PropertyChanged}" Margin="21,64,287,35">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Width="60" Header="User Id" DisplayMemberBinding="{Binding UserId}" />
+                    <GridViewColumn Width="150" Header="User Name" DisplayMemberBinding="{Binding UserName}" />
+                    <GridViewColumn Width="150" Header="Full Name" DisplayMemberBinding="{Binding FullName}" />
+                    <GridViewColumn Width="100" Header="Code" DisplayMemberBinding="{Binding Mssv}" />
+                    <GridViewColumn Width="100" Header="Role" DisplayMemberBinding="{Binding Role.RoleName}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="Course Detail"
+FontSize="36"
+FontWeight="Bold"
+HorizontalAlignment="Center"
+Margin="0,10,0,0"
+VerticalAlignment="Top">
+            <Label.Foreground>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#00A651" Offset="0"/>
+                    <!-- Xanh lá đậm -->
+                    <GradientStop Color="#7CFF7C" Offset="1"/>
+                    <!-- Xanh lá nhạt -->
+                </LinearGradientBrush>
+            </Label.Foreground>
+
+            <Label.Effect>
+                <DropShadowEffect ShadowDepth="3" BlurRadius="8" Opacity="0.4"/>
+            </Label.Effect>
+        </Label>
+        <Label Content="Class" HorizontalAlignment="Left" Margin="522,154,0,0" VerticalAlignment="Top"/>
+        <TextBox IsEnabled="False" x:Name="class" HorizontalAlignment="Left" Margin="591,158,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="Oral" HorizontalAlignment="Left" Margin="522,187,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="pt1" HorizontalAlignment="Left" Margin="591,191,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="15-minute" HorizontalAlignment="Left" Margin="522,224,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="pt2" HorizontalAlignment="Left" Margin="591,228,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="One-period" HorizontalAlignment="Left" Margin="522,262,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="pt3" HorizontalAlignment="Left" Margin="591,266,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="Semester" HorizontalAlignment="Left" Margin="520,301,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="final" HorizontalAlignment="Left" Margin="591,305,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Button Click="exit" Content="Exit" HorizontalAlignment="Left" Margin="618,347,0,0" VerticalAlignment="Top" Width="74"/>
+        <Label Content="Student Name" HorizontalAlignment="Left" Margin="520,64,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="studentname" IsEnabled="False" HorizontalAlignment="Left" Margin="618,70,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="147"/>
+        <TextBox x:Name="code" IsEnabled="False" HorizontalAlignment="Left" Margin="591,114,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="174"/>
+        <Label Content="Code" HorizontalAlignment="Left" Margin="520,110,0,0" VerticalAlignment="Top"/>
+        <Button Click="save" Content="Save" HorizontalAlignment="Left" Margin="528,347,0,0" VerticalAlignment="Top" Width="71"/>
+        <Button Click="back" Background="#FF14FFC2" Content="Back" HorizontalAlignment="Left" Margin="704,347,0,0" VerticalAlignment="Top" Width="61"/>
+    </Grid>
+</Window>

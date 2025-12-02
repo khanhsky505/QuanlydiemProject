@@ -1,0 +1,61 @@
+﻿<Window x:Class="QuanlydiemProject.ManageCourse"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:QuanlydiemProject"
+        mc:Ignorable="d"
+        Title="ManageCourse" Height="450" Width="800">
+    <Grid>
+        <ListView PreviewMouseLeftButtonUp="selectC" ItemsSource="{Binding courses, UpdateSourceTrigger=PropertyChanged}" Margin="10,102,228,32">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Width="70" Header="Course ID" DisplayMemberBinding="{Binding Id}" />
+                    <GridViewColumn Width="170" Header="Name Class" DisplayMemberBinding="{Binding IdLopNavigation.TenLop}" />
+                    <GridViewColumn Width="150" Header="Name Subject" DisplayMemberBinding="{Binding MaMonNavigation.TenMon}" />
+                    <GridViewColumn Width="150" Header="Teacher" DisplayMemberBinding="{Binding TeacherNavigation.UserName}" />
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="Manage Course"
+FontSize="36"
+FontWeight="Bold"
+HorizontalAlignment="Center"
+Margin="0,10,0,0"
+VerticalAlignment="Top">
+            <Label.Foreground>
+                <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                    <GradientStop Color="#00A651" Offset="0"/>
+                    <!-- Xanh lá đậm -->
+                    <GradientStop Color="#7CFF7C" Offset="1"/>
+                    <!-- Xanh lá nhạt -->
+                </LinearGradientBrush>
+            </Label.Foreground>
+
+            <Label.Effect>
+                <DropShadowEffect ShadowDepth="3" BlurRadius="8" Opacity="0.4"/>
+            </Label.Effect>
+        </Label>
+        <Label Content="Course Id:" HorizontalAlignment="Left" Margin="584,102,0,0" VerticalAlignment="Top"/>
+        <Label Content="Class:" HorizontalAlignment="Left" Margin="584,154,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="courese_id" IsEnabled="false" HorizontalAlignment="Left" Margin="649,106,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="120"/>
+        <ComboBox x:Name="lop" HorizontalAlignment="Left" Margin="649,156,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="TenLop" SelectedValuePath="Id"/>
+        <Label Content="Subject:" HorizontalAlignment="Left" Margin="584,202,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="subject" HorizontalAlignment="Left" Margin="649,204,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="MaMon" SelectedValuePath="MaMon"/>
+        <Button Click="Create" Content="Create" HorizontalAlignment="Left" Margin="593,296,0,0" VerticalAlignment="Top" Width="74"/>
+        <Button Click="update" Content="Update" HorizontalAlignment="Left" Margin="698,296,0,0" VerticalAlignment="Top" Width="74"/>
+        <Button Click="back" Background="#FF14FFC2" Content="Back" HorizontalAlignment="Left" Margin="698,331,0,0" VerticalAlignment="Top" Height="20" Width="74"/>
+        <Label Content="Teacher:" HorizontalAlignment="Left" Margin="583,250,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="teacherCombo" HorizontalAlignment="Left" Margin="649,252,0,0" VerticalAlignment="Top" Width="120" DisplayMemberPath="UserName" SelectedValuePath="UserId" />
+        <Label Content="Class:" HorizontalAlignment="Left" Margin="15,61,0,0" VerticalAlignment="Top"/>
+        <Label Content="Subject:" HorizontalAlignment="Left" Margin="173,61,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="class_s" HorizontalAlignment="Left" Margin="55,65,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="95"/>
+        <TextBox x:Name="subject_s" HorizontalAlignment="Left" Margin="227,67,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="95"/>
+        <Label Content="Teacher:" HorizontalAlignment="Left" Margin="345,62,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="teacher_s" HorizontalAlignment="Left" Margin="400,67,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="95"/>
+        <Button Click="search" Background="#FF14FFC2" Content="Search" HorizontalAlignment="Left" Margin="522,65,0,0" VerticalAlignment="Top" Width="50"/>
+        <Button Click="Refresh" Content="Refresh" HorizontalAlignment="Left" Margin="593,331,0,0" VerticalAlignment="Top" Width="74"/>
+        <Rectangle HorizontalAlignment="Left" RadiusX="15" RadiusY="15" Height="300" Margin="582,100,0,0" Stroke="Black" VerticalAlignment="Top" Width="195"/>
+
+    </Grid>
+</Window>
